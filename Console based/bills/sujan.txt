@@ -1,0 +1,7 @@
+Bill breakdown: 
+apple: ...$2.00 
+chips: ...$5.00 
+juice: ...$3.00 
+burger: ...$10.00 
+tip: ...5.00 
+total: ...25.00 
